@@ -14,5 +14,5 @@
 #### 🧑‍🎓 Работала с массивами, использовала сериализацию/десериализацию в формате json, валидация ввода данных пользователя.
 
 ## Игра
-<img width="1398" height="1003" alt="ShareX_kYBXj5JJNu-1 25x" src="https://github.com/user-attachments/assets/17656e47-8570-4b3f-8756-615e3b6b15ec" />
+<img width="1043" height="880" alt="e38f909d-500f-427f-bcda-e5ce7d58b651" src="https://github.com/user-attachments/assets/86116f0a-9930-406b-8665-b007987d671b" />
 
